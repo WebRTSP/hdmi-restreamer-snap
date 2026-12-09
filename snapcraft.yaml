@@ -93,6 +93,7 @@ parts:
       - libconfig-dev
       - libmicrohttpd-dev
       - libwebsockets-dev
+      - libgssdp-1.6-dev
     stage-packages:
       - libconfig9
       - libx264-164
@@ -101,6 +102,7 @@ parts:
       - libwebsockets19t64
       - libwebsockets-evlib-glib
       - v4l-utils
+      - libgssdp-1.6-0
 apps:
   V4L2ReStreamer:
     command: opt/${CRAFT_PROJECT_NAME}/bin/V4L2ReStreamer
