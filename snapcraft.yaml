@@ -41,7 +41,7 @@ parts:
       - libsrtp2-dev
       - libglib2.0-dev
     meson-parameters:
-      - --prefix=/opt/${SNAPCRAFT_PROJECT_NAME}
+      - --prefix=/opt/${CRAFT_PROJECT_NAME}
       - --buildtype=release
       - -Dbase=enabled
       - -Dgood=enabled
